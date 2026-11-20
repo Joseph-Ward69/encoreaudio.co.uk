@@ -27,8 +27,16 @@
 
   <h2>About Encore Audio</h2>
   <details open><summary>What is Encore Audio?</summary>
-    <p>A music server and player for your own collection. It runs on a Windows PC, organises the music in your folder or on your NAS,
-      and plays it on your streamers and on your Android phone or tablet, with the original files sent unchanged.</p></details>
+    <p>A music server and player for your own collection. It runs on a Windows or Linux PC, organises the music in your folder or on
+      your NAS, and plays it on your streamers, your Android phone or tablet, your computers and your TV, with the original files sent
+      unchanged.</p></details>
+  <details><summary>Can I use it from my computer?</summary>
+    <p>Yes. Encore Desktop, for Windows, lets you browse and play your whole library from any PC in the house: on your streamers, or
+      through the PC's own speakers or DAC, bit-perfect. It also runs the server's settings and conversions, so the server itself can
+      sit out of the way. A Mac version is on the way.</p></details>
+  <details><summary>Can I listen on my TV?</summary>
+    <p>Yes. Encore Cinema, our app for Google TV, Android TV and Fire TV, plays your Encore Audio library and internet radio, on the
+      TV or on any of your streamers, with the album art, track details and a moving visualiser on the big screen.</p></details>
   <details><summary>Does it change my music files?</summary>
     <p>No. Encore only reads your files. It never edits tags, moves, renames or deletes anything. Album details and artwork it finds
       online are kept in its own database. The one exception is converting, and only when you ask: see below.</p></details>
@@ -81,17 +89,32 @@
   <details><summary>Can I listen when I'm away from home?</summary>
     <p>Yes. Turn on remote access in Encore's settings and your paired phones and tablets can play your library over the internet,
       encrypted. It needs a port opened on your router; Encore can do that for you on most routers.</p></details>
+  <details><summary>Listening away from home stopped working after my router updated. What do I do?</summary>
+    <p>Router firmware updates sometimes switch off port forwarding without telling you. We've seen this with eero mesh routers: after
+      an update the rule still shows in the router's app, but the router no longer applies it. To put it right:</p>
+    <ol>
+      <li>Make sure the router has finished updating. Some updates come in two parts, and forwarding may not work until both are done.</li>
+      <li>Ask the router to open the port again. On Windows, in Encore's settings under Away from home, press <em>Open the port on
+        my router (UPnP)</em>. On Linux, run <code style="white-space:nowrap">encore --open-port</code>. This works on routers with UPnP turned on.</li>
+      <li>If your router has UPnP off, or you set the forward by hand, delete the forward in the router's app, add it again, and then
+        restart the router.</li>
+      <li>Check that the forward points at the computer running Encore Audio. If you've moved Encore to a different computer, the old
+        forward will still point at the old one.</li>
+    </ol>
+    <p>Then try it on your phone with Wi-Fi turned off. Nothing on your phone needs changing.</p></details>
   <details><summary>Can I listen offline?</summary>
     <p>Yes. Download albums and playlists to your phone or tablet, at full quality, and play them with no connection at all.</p></details>
   <details><summary>How many phones and tablets can I use?</summary>
     <p>As many of your own as you like. Each one is paired with your Encore at home.</p></details>
 
   <h2>Your PC and your data</h2>
-  <details><summary>Does it run on a Mac or a NAS?</summary>
-    <p>The server runs on Windows 10 and 11 for now. Your music can live on a NAS: Encore reads it over the network.</p></details>
+  <details><summary>Does it run on Linux, a Mac or a NAS?</summary>
+    <p>The server runs on Windows 10 and 11, and on Linux (Ubuntu), where it runs as a background service with no screen needed:
+      a small, quiet mini PC makes a good home for it. A Mac version and running on a NAS are planned. Your music can already live on
+      a NAS: Encore reads it over the network.</p></details>
   <details><summary>Does the PC need to stay on?</summary>
-    <p>Yes, while you want to listen: Encore is the server your streamers and phones play from. It can run quietly in the system tray
-      and start with Windows.</p></details>
+    <p>Yes, while you want to listen: Encore is the server your streamers and phones play from. On Windows it can run quietly in the
+      system tray and start with Windows; on Linux it starts by itself when the computer does.</p></details>
   <details><summary>Do I need an internet connection?</summary>
     <p>Not to play your music at home. The internet is only used for optional extras: album and artist information, artwork,
       internet radio, headphone profiles and listening away from home.</p></details>
