@@ -241,3 +241,8 @@ figure.shot:hover img { transform: translateY(-3px); box-shadow: 0 24px 60px -24
   .blob, .rings i, .grad, .video-icon, .eq span, .marquee .track { animation: none !important; }
   .rings { display: none; }
 }
+
+/* Demo page: the demo library's covers */
+.demo-covers { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); margin: 22px 0 8px; }
+.demo-covers img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+@media (max-width: 600px) { .demo-covers { grid-template-columns: repeat(4, 1fr); gap: 6px; } .demo-covers img { border-radius: 5px; } }
