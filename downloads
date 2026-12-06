@@ -1,0 +1,9 @@
+DL=https://download.encoreaudio.co.uk:8445
+AUDIO_VERSION=0.26.0
+AUDIO_WIN=EncoreAudioSetup-0.26.0.exe
+AUDIO_WIN_MB=86
+AUDIO_LINUX=encore-audio-linux-0.26.0.tar.gz
+AUDIO_LINUX_MB=48
+DESKTOP_VERSION=0.8.2
+DESKTOP_WIN=EncoreDesktop-0.8.2-win-x64.exe
+DESKTOP_MB=48

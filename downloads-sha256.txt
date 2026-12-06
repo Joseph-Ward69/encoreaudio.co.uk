@@ -1,0 +1,3 @@
+7ab7548a20fdb1af95e9a1fffdfc1f24548487c5d664f69b5d206722c1bdd6f3  EncoreAudioSetup-0.26.0.exe
+2d70682e3be53999db3b6720498e86ca65e7dff5b843a3495c31899613a1f218  encore-audio-linux-0.26.0.tar.gz
+d7b9d9896a17adb60d1bf9ce03d8ed703c4d6ca88f3493d149f77fef8e594df8  EncoreDesktop-0.8.2-win-x64.exe
