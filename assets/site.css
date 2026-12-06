@@ -246,3 +246,15 @@ figure.shot:hover img { transform: translateY(-3px); box-shadow: 0 24px 60px -24
 .demo-covers { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); margin: 22px 0 8px; }
 .demo-covers img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
 @media (max-width: 600px) { .demo-covers { grid-template-columns: repeat(4, 1fr); gap: 6px; } .demo-covers img { border-radius: 5px; } }
+
+/* Buy page: price cards */
+.price-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin: 26px 0 12px; }
+.card.price { display: flex; flex-direction: column; gap: 6px; padding: 24px 26px; }
+.card.price h3 { margin: 0; }
+.card.price .amount { font-size: 38px; font-weight: 700; color: var(--text); margin: 4px 0 6px; }
+.card.price .amount span { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 6px; vertical-align: 6px; }
+.card.price ul { margin: 0 0 18px; padding-left: 20px; color: var(--muted); flex: 1; }
+.card.price li { color: var(--muted); margin-bottom: 4px; }
+.card.price .btn { text-align: center; }
+.card.price.best { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+details summary { cursor: pointer; font-weight: 600; }
