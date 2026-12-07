@@ -26,7 +26,7 @@
 <main>
 <div class="wrap doc">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated 6 December 2026</p>
+  <p class="muted">Last updated 7 December 2026</p>
 
   <p>Encore Audio is made by Encore Audio Ltd ("we", "us"), a company registered in England and Wales (company number 17539933),
     registered office 128 City Road, London EC1V 2NX. We are responsible for your data. This policy covers the
@@ -37,7 +37,8 @@
   <ul>
     <li>Encore Audio has <strong>no adverts, no analytics and no tracking</strong>. We don't sell or share data.</li>
     <li>Your <strong>music library, playlists, settings and listening history stay on your own devices</strong>. We never receive them.</li>
-    <li>Encore only contacts other services to do things you've asked for, such as looking up album artwork or playing a radio station.</li>
+    <li>Encore only contacts other services to do things you've asked for, such as looking up album artwork or playing a radio station,
+      plus a <strong>daily check for updates</strong> (from version 1.1) that sends nothing about you and can be turned off.</li>
   </ul>
 
   <h2>The Encore Audio server (Windows and Linux)</h2>
@@ -51,14 +52,29 @@
       when you play one.</li>
     <li><strong>ipify.org</strong>: only when you use "Away from home", to find your home's public internet address.</li>
     <li><strong>Your router</strong> (on your own network): only if you ask Encore to open a port for remote access.</li>
+    <li><strong>Our download server</strong> (download.encoreaudio.co.uk, from version 1.1): once a day, to see whether a newer
+      Encore Audio is out. It reads one small public file and sends nothing about you, your computer or your library; the server
+      keeps no record of who checks. Nothing is installed unless you choose <em>Update now</em>. Turn it off in Settings, or on
+      Linux with <code>encore --updates off</code>.</li>
   </ul>
   <p>Like any internet request, these services see your public IP address. Each has its own privacy policy.</p>
+
+  <h2>Encore Desktop (Windows)</h2>
+  <p><strong>Stored on your PC only:</strong> the connection to your Encore server (its address and an access key), your settings,
+    and a cache of album artwork.</p>
+  <p><strong>What it connects to:</strong> your own Encore server, and radio stations (their streams and logos) when you browse or
+    play radio on this PC. From version 1.1 it also checks our download server once a day
+    for a newer Encore Desktop, in the same way as the server above (nothing about you is sent, and you can turn it off in Settings).
+    It installs one only when you choose <em>Update now</em>, after checking the download is exactly the file we published.</p>
+  <p>It contains no advertising, analytics or crash-reporting services.</p>
 
   <h2>The Encore Audio app (Android)</h2>
   <p><strong>Stored on your device only:</strong> the connection to your Encore server (its address and an access key), your settings and sound
     settings, headphone profiles you've chosen, and any albums you download for offline listening.</p>
   <p><strong>What it connects to:</strong> your own Encore server, at home or (if you turn on remote access) over the internet, encrypted.
     It also fetches headphone correction profiles from the public AutoEQ project on GitHub when you choose one.</p>
+  <p>The app doesn't check for updates itself (Google Play does that). If your Encore server says a newer version of it is
+    available, the app mentions it in Settings.</p>
   <p><strong>Permissions it asks for, and why:</strong></p>
   <ul>
     <li><strong>Music and audio files</strong>: only if you choose to play music stored on the device itself.</li>
