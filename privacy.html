@@ -26,7 +26,7 @@
 <main>
 <div class="wrap doc">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated 7 December 2026</p>
+  <p class="muted">Last updated 10 December 2026</p>
 
   <p>Encore Audio is made by Encore Audio Ltd ("we", "us"), a company registered in England and Wales (company number 17539933),
     registered office 128 City Road, London EC1V 2NX. We are responsible for your data. This policy covers the
@@ -43,11 +43,19 @@
 
   <h2>The Encore Audio server (Windows and Linux)</h2>
   <p><strong>Stored on your PC only:</strong> your library database (track details, artwork, sound measurements), settings, playlists,
-    radio favourites, a log file, and the names of the phones and tablets you've paired (with a secure fingerprint of each one's access key).</p>
+    radio favourites, a log file, and the names of the phones and tablets you've paired (with a secure fingerprint of each one's access key).
+    From version 1.1 it also keeps your CD and vinyl collection (what you own, prices paid, where you bought it and where it's kept)
+    and, if you link Discogs, your Discogs username and the access token you pasted in.</p>
   <p><strong>Services it contacts:</strong></p>
   <ul>
     <li><strong>MusicBrainz, Wikipedia and the Cover Art Archive</strong>: album and artist names, to fetch album details, biographies and
       artwork. You can turn this off in Settings.</li>
+    <li><strong>Discogs</strong> (from version 1.1, only if you link your Discogs account in the collection): your Discogs username
+      and access token, to import your Discogs collection, look up what your records are worth, find a release from a barcode you
+      scan, and add a record to your Discogs collection when you choose to. Unlink it at any time and the token is deleted. Discogs
+      has its own privacy policy.</li>
+    <li><strong>MusicBrainz</strong> (from version 1.1): a barcode you scan or type, when Discogs isn't linked or doesn't know it,
+      to find which release it is.</li>
     <li><strong>radio-browser.info</strong>: your searches in the Radio section, to list stations. <strong>Radio stations</strong> themselves,
       when you play one.</li>
     <li><strong>ipify.org</strong>: only when you use "Away from home", to find your home's public internet address.</li>
@@ -82,6 +90,9 @@
     <li><strong>Nearby devices (Bluetooth)</strong>: to show which Bluetooth codec your headphones are using, such as LDAC.</li>
     <li><strong>Network access and Wi-Fi multicast</strong>: to find Encore on your home network and stream from it.</li>
     <li><strong>Audio settings</strong>: to set up a USB DAC's output format when you turn that option on.</li>
+    <li><strong>No camera permission.</strong> When you scan a CD or record's barcode (from version 0.17), the scanning screen is
+      Google's code scanner, part of Google Play services, which is covered by Google's privacy policy. The app itself never sees the
+      camera; it receives only the barcode number, which it sends to your own Encore server to look the record up.</li>
     <li><strong>Running in the background</strong>: so music keeps playing and downloads finish with the screen off.</li>
   </ul>
   <p>The app contains no advertising, analytics or crash-reporting services, and collects no personal data.</p>
